@@ -1,6 +1,6 @@
 package ar.edu.unahur.obj2.practicaparcial1.recetas;
 
-public class Receta {
+public class Receta implements IReceta {
 
     protected String nombre;
     protected String autor;
@@ -19,18 +19,22 @@ public class Receta {
         this.aniosDeTradicion = aniosDeTradicion;
     }
 
+    @Override
     public String getNombre() {
         return nombre;
     }
 
+    @Override
     public String getAutor() {
         return autor;
     }
 
+    @Override
     public Integer getValorNutricionalBase() {
         return valorNutricionalBase;
     }
 
+    @Override
     public Integer getAniosDeTradicion() {
         return aniosDeTradicion;
     }

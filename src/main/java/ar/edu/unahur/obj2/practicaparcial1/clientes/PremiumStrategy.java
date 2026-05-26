@@ -1,6 +1,6 @@
 package ar.edu.unahur.obj2.practicaparcial1.clientes;
 
-import ar.edu.unahur.obj2.practicaparcial1.recetas.Receta;
+import ar.edu.unahur.obj2.practicaparcial1.recetas.IReceta;
 import java.util.Set;
 
 public class PremiumStrategy implements LeGustaStrategy {
@@ -12,7 +12,7 @@ public class PremiumStrategy implements LeGustaStrategy {
     }
 
     @Override
-    public boolean leGusta(Receta receta) {
+    public boolean leGusta(IReceta receta) {
         return autoresPreferidos.contains(receta.getAutor());
     }
 }
